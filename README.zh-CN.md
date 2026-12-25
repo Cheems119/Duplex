@@ -54,3 +54,7 @@
 界面采用 Flutter 和 Material 3，Rust 通过 Flutter Rust Bridge 管理测速任务和本地历史。构建时会在指定版本的 iperf3 源码上应用项目补丁。详见[中文开发说明](app/README.md)和[英文构建指南](docs/BUILD.md)。
 
 本项目独立开发，原创部分采用 [MIT 许可证](LICENSE)。iperf3、运行库、字体及其他依赖保留各自的许可，详见[第三方说明](verification/THIRD_PARTY.md)。分发安装包前请核对[发布清单](docs/RELEASE.md)。
+
+## 致谢
+
+本项目由 Cheems119 与 OpenAI Codex 协作开发。

@@ -54,3 +54,7 @@ Invitations apply to one test. A manually started **Server** accepts standard ip
 The UI uses Flutter and Material 3. Rust manages tests and local history through Flutter Rust Bridge. The build applies the project's worker patches to a pinned iperf3 release.
 
 This is an independent project. Original contributions are available under the [MIT License](LICENSE). See [third-party notices](verification/THIRD_PARTY.md) for iperf3, the platform runtimes, fonts and dependencies. See [release preparation](docs/RELEASE.md) before distributing binaries.
+
+## Acknowledgements
+
+Developed by Cheems119 in collaboration with OpenAI Codex.
