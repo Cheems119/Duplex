@@ -7,6 +7,19 @@ import 'session.dart';
 import 'native/api.dart' as api;
 import 'native/frb_generated.dart';
 
+// path_provider derives the Windows folder from the executable's ProductName.
+// Keep existing profiles in place so older versions can still read them.
+Future<Directory> windowsProfileDirectory(Directory support) async {
+  final previous = Directory.fromUri(support.parent.uri.resolve('iperf_gui/'));
+  return await previous.exists() ? previous : support;
+}
+
+Future<Directory> _profileDirectory() async {
+  final support = await getApplicationSupportDirectory();
+  if (Platform.isWindows) return windowsProfileDirectory(support);
+  return support;
+}
+
 class LocalEngine implements IperfEngine {
   String? _activeId;
   bool _background = false;
@@ -41,7 +54,7 @@ class LocalEngine implements IperfEngine {
             Platform.resolvedExecutable,
           ).parent.uri.resolve('iperf_bridge.dll').toFilePath();
     await RustLib.init(externalLibrary: ExternalLibrary.open(library));
-    final directory = storage ?? await getApplicationSupportDirectory();
+    final directory = storage ?? await _profileDirectory();
     final init = jsonDecode(await api.initialize(directory: directory.path));
     supportsServer = init['capabilities']['server'] == true;
     if (init['capabilities']['client'] != true) {

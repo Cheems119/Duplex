@@ -1,6 +1,7 @@
 import 'dart:io';
 
 import 'package:flutter/material.dart';
+import 'package:iperf_gui/branding.dart';
 import 'package:iperf_gui/data/platform_tasks.dart';
 import 'package:iperf_gui/design/theme.dart';
 import 'package:iperf_gui/design/windows_caption.dart';
@@ -14,7 +15,7 @@ Future<void> main() async {
       theme: theme,
       home: const WindowsCaption(
         child: Scaffold(
-          body: Center(child: Text('iperf3 GUI · Windows platform check')),
+          body: Center(child: Text('$appName · Windows platform check')),
         ),
       ),
     ),

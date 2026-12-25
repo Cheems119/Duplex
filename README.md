@@ -1,14 +1,16 @@
 <p align="center">
   <img src="app/assets/branding/iperf3-09-icon.png" width="80" height="80" alt="">
 </p>
-<h1 align="center">iperf3 GUI</h1>
-<p align="center">Measure throughput between your own devices on a local network.</p>
+<h1 align="center">Duplex</h1>
+<p align="center">iPerf3 Network Speed Test</p>
 <p align="center"><b>Windows x64 · Android ARM64</b></p>
-<p align="center"><a href="https://github.com/Cheems119/iperf3-GUI/releases/latest"><strong>Download the latest release</strong></a> · <a href="CHANGELOG.md">Release notes</a> · <a href="PRIVACY.md">Privacy</a> · <a href="SECURITY.md">Security</a></p>
-<p align="center"><a href="https://github.com/Cheems119/iperf3-GUI/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/Cheems119/iperf3-GUI/actions/workflows/checks.yml/badge.svg"></a></p>
+<p align="center"><a href="https://github.com/Cheems119/Duplex/releases/latest"><strong>Download the latest release</strong></a> · <a href="CHANGELOG.md">Release notes</a> · <a href="PRIVACY.md">Privacy</a> · <a href="SECURITY.md">Security</a></p>
+<p align="center"><a href="https://github.com/Cheems119/Duplex/actions/workflows/checks.yml"><img alt="Checks" src="https://github.com/Cheems119/Duplex/actions/workflows/checks.yml/badge.svg"></a></p>
 <p align="center">English · <a href="README.zh-CN.md">简体中文</a></p>
 
-Open the app on two devices, select a nearby peer and approve one test. Both screens show live throughput. You can also connect directly to a standard [iperf3](https://github.com/esnet/iperf) server on a router, NAS or computer.
+Open Duplex on two devices on the same local network. Select a nearby device and accept the invitation on the other one. Both screens show live throughput. You can also connect directly to a standard [iperf3](https://github.com/esnet/iperf) server on a router, NAS or computer.
+
+*Duplex was formerly called iperf3 GUI. The [v1.0.0 downloads](https://github.com/Cheems119/Duplex/releases/tag/v1.0.0) still use that name.*
 
 <p align="center">
   <img width="31%" src="docs/media/en/nearby.png" alt="Select a nearby device">

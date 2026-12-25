@@ -4,6 +4,7 @@ import 'dart:typed_data';
 import 'package:flutter/foundation.dart' show mapEquals;
 import 'package:intl/intl.dart';
 
+import '../branding.dart';
 import '../l10n/strings.dart';
 import 'history.dart';
 import 'models.dart';
@@ -139,7 +140,7 @@ class ResultReport {
   }
 
   String summary(AppLocalizations l) {
-    final lines = <String>['iperf3 GUI'];
+    final lines = <String>[appName];
     for (final (i, entry) in series.indexed) {
       final f = entry.values;
       if (comparing || i == 0) {

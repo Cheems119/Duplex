@@ -74,7 +74,7 @@ bool TaskControls::Icon(DWORD operation) {
   data.uFlags = NIF_ICON | NIF_MESSAGE | NIF_TIP;
   data.uCallbackMessage = kTray;
   data.hIcon = LoadIconW(GetModuleHandle(nullptr), MAKEINTRESOURCEW(IDI_APP_ICON));
-  auto tip = L"iperf3 GUI - " + status_;
+  auto tip = L"Duplex - " + status_;
   if (progress_ >= 0) tip += L" " + std::to_wstring(progress_) + L"%";
   wcsncpy_s(data.szTip, tip.c_str(), _TRUNCATE);
   return Shell_NotifyIconW(operation, &data) != FALSE;

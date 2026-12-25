@@ -1,4 +1,4 @@
-# Build from source
+# Build Duplex from source
 
 [English overview](../README.md) · [简体中文](../README.zh-CN.md) · [中文开发说明](../app/README.md)
 
@@ -23,6 +23,8 @@ Pop-Location
 The standard tests use local samples, simulated engines and loopback sockets. The ignored native tests need a compiled Windows worker. For the optional bilingual screenshot gallery run `flutter test --no-pub tool/gallery.dart` in `app/`. It writes sample screens to `app/build/gallery/`. Install the Microsoft YaHei font for Chinese captures on Windows.
 
 ## Windows x64
+
+Run `Duplex.exe` from the complete build directory. Windows uses `%APPDATA%\dev.iperfgui\Duplex` for new profiles. If the previous `iperf_gui` profile directory exists alongside it, Duplex continues using that directory for settings and history.
 
 Install [Cygwin](https://cygwin.com/install.html) x86_64 with the matching **cygwin 3.6.12-1** and **gcc-core 14.4.0-1** packages, including the standard shell and build tools. The default root is `.tools/cygwin-build/root`. If using a separate installation pass its root as shown below.
 

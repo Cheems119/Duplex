@@ -115,7 +115,7 @@ class TaskService : Service() {
             @Suppress("DEPRECATION")
             val builder = if (Build.VERSION.SDK_INT >= 26) Notification.Builder(this, CHANNEL)
                 else Notification.Builder(this)
-            builder.setContentTitle("iperf3 GUI")
+            builder.setContentTitle(applicationInfo.loadLabel(packageManager))
                 .setSmallIcon(R.drawable.ic_launcher_foreground)
                 .setContentText(task.status)
                 .setContentIntent(open)

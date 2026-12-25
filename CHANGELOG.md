@@ -1,5 +1,10 @@
 # Changelog · 更新日志
 
+## Unreleased · 未发布
+
+- Renamed iperf3 GUI to Duplex. The Android application ID is unchanged. On Windows, launch `Duplex.exe` to continue using existing settings and history.
+- iperf3 GUI 更名为 Duplex。Android 应用 ID 保持不变。Windows 运行 `Duplex.exe` 即可沿用原有设置和历史记录。
+
 ## 1.0.0
 
 First public release for Windows x64 and Android ARM64.

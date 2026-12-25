@@ -40,9 +40,9 @@ android {
         applicationId = "dev.iperfgui.iperf_gui"
         if (providers.gradleProperty("platformCheck").orNull == "true") {
             applicationIdSuffix = ".platformcheck"
-            manifestPlaceholders["appLabel"] = "iperf3 GUI QA"
+            manifestPlaceholders["appLabel"] = "Duplex QA"
         } else {
-            manifestPlaceholders["appLabel"] = "iperf3 GUI"
+            manifestPlaceholders["appLabel"] = "Duplex"
         }
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.

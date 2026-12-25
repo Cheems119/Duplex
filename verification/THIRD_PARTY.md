@@ -1,6 +1,6 @@
 # Third-party notices · 第三方组件
 
-The MIT license covers original contributions to iperf3 GUI. Third-party software, fonts, icons, generated bindings and upstream portions of patches retain their own terms. This project is independent of ESnet. The logo is the project author's iperf3-09 artwork.
+The MIT license covers original contributions to Duplex (formerly iperf3 GUI). Third-party software, fonts, icons, generated bindings and upstream portions of patches retain their own terms. This project is independent of ESnet. The logo is the project author's iperf3-09 artwork.
 
 Source files are under `app/assets/licenses/` and `app/assets/fonts/`. The Windows bundle carries these in `data/flutter_assets/assets/`, the Android APK in `assets/flutter_assets/assets/`. Flutter packages ship additional notices through the Flutter license registry. Open **Settings → About** to read them.
 

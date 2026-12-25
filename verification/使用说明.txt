@@ -1,6 +1,6 @@
-iperf3 GUI  1.0.0  ·  Windows x64
+Duplex  1.0.0  ·  Windows x64
 
-请先解压整个文件夹，再运行 iperf_gui.exe。保留同目录的 data、iperf3.exe 和动态库。
+请先解压整个文件夹，再运行 Duplex.exe。保留同目录的 data、iperf3.exe 和动态库。
 
 在「设置 → 语言」选择「简体中文」或 English。应用即时切换并保存语言。
 To switch to English, open 设置 (Settings) → 语言 (Language) and select English.

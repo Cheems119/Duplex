@@ -3,6 +3,7 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
+import 'branding.dart';
 import 'data/local_engine.dart';
 import 'data/models.dart';
 import 'data/platform_tasks.dart';
@@ -16,7 +17,7 @@ Future<void> main() async {
       'Google Sans',
     ], await rootBundle.loadString('assets/fonts/OFL.txt'));
     for (final entry in const {
-      'iperf3 GUI': 'iperf3-gui',
+      appName: 'iperf3-gui',
       'Rust dependencies': 'rust',
       'iperf3': 'iperf3',
       'Material Symbols Rounded': 'material-symbols',

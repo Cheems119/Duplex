@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../branding.dart';
 import '../data/models.dart';
 import '../data/report.dart';
 import '../l10n/strings.dart';
@@ -110,7 +111,7 @@ class ReportCard extends StatelessWidget {
                     borderRadius: BorderRadius.circular(9),
                     child: const Image(image: logo, width: 34, height: 34),
                   ),
-                  Expanded(child: Text('iperf3 GUI', style: t.titleLarge)),
+                  Expanded(child: Text(appName, style: t.titleLarge)),
                   Text(
                     report.comparing ? l.compareRecords : l.testDetails,
                     style: t.labelLarge?.copyWith(color: c.primary),

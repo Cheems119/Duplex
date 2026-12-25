@@ -4,7 +4,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Remove addresses, notes, device identifiers and credentials. For security reports, see [SECURITY.md](https://github.com/Cheems119/iperf3-GUI/blob/main/SECURITY.md).
+        Remove addresses, notes, device identifiers and credentials. For security reports, see [SECURITY.md](https://github.com/Cheems119/Duplex/blob/main/SECURITY.md).
         请移除地址、备注、设备标识和凭据。安全问题请按安全政策私下报告。
   - type: input
     id: environment

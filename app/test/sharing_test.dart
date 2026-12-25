@@ -151,7 +151,7 @@ void main() {
       });
       messenger.setMockMethodCallHandler(ReportFiles.channel, (call) async {
         expect(call.method, 'savePath');
-        expect(call.arguments, matches(r'^iperf3-[0-9]+[.]json$'));
+        expect(call.arguments, matches(r'^Duplex-[0-9]+[.]json$'));
         return path;
       });
       final bytes = ResultReport([measurement(0)]).jsonBytes();
@@ -182,6 +182,7 @@ void main() {
         everyElement(600e6),
       );
       final result = jsonDecode(utf8.decode(report.jsonBytes()));
+      expect(result['format'], 'iperf3-gui-v1');
       expect(result['records'][0]['flows'], hasLength(2));
       expect(report.csvBytes(), isNotEmpty);
     },
@@ -298,6 +299,7 @@ void main() {
       expect(sink.sent, isNull);
       final preview = find.byType(SelectableText);
       String text() => t.widget<SelectableText>(preview).data!;
+        expect(text(), startsWith('Duplex\n'));
       expect(text(), isNot(contains('192.168.1.1')));
       expect(text(), isNot(contains('书房')));
       expect(text(), contains('500.0 Mbps'));
@@ -381,6 +383,7 @@ void main() {
       await tap(t, find.byTooltip('分享结果'));
       await tap(t, find.text('图片'));
       expect(find.byType(ReportCard), findsOneWidget);
+        expect(find.text('Duplex'), findsOneWidget);
       expect(find.text('-23.1%'), findsWidgets);
       final chart = t.widget<ComparisonChart>(
         find.descendant(

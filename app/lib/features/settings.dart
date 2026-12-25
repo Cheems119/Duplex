@@ -2,6 +2,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:iperf_gui/design/symbols.dart';
+import '../branding.dart';
 import '../data/models.dart';
 import '../data/cooperative.dart';
 import 'cooperative.dart';
@@ -257,7 +258,7 @@ class SettingsPage extends ConsumerWidget {
             ]),
             group(context.l10n.about, [
               ListTile(
-                title: const Text('iperf3 GUI'),
+                title: const Text(appName),
                 subtitle: Text(context.l10n.licensesVersion(_version)),
                 trailing: const Icon(Symbols.chevron_right_rounded),
                 onTap: () => showLicensePage(

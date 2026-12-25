@@ -2,6 +2,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:iperf_gui/design/symbols.dart';
+import 'branding.dart';
 import 'data/session.dart';
 import 'data/cooperative.dart';
 import 'features/cooperative.dart';
@@ -22,7 +23,7 @@ class IperfApp extends ConsumerWidget {
   @override
   Widget build(BuildContext context, WidgetRef ref) => MaterialApp(
     debugShowCheckedModeBanner: false,
-    title: 'iperf3 GUI',
+    title: appName,
     theme: appTheme(Brightness.light),
     darkTheme: appTheme(Brightness.dark),
     highContrastTheme: appTheme(Brightness.light, contrast: true),

@@ -1,5 +1,6 @@
 import 'dart:io';
 import 'package:flutter/services.dart';
+import '../branding.dart';
 import 'report.dart';
 
 class ReportFiles {
@@ -25,7 +26,7 @@ class ReportFiles {
     required bool send,
   }) async {
     final name =
-        'iperf3-${DateTime.now().microsecondsSinceEpoch}.${format.extension}';
+        '$appName-${DateTime.now().microsecondsSinceEpoch}.${format.extension}';
     if (canSend) {
       return await channel.invokeMethod<bool>(send ? 'sendFile' : 'save', {
             'name': name,

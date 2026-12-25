@@ -5,7 +5,11 @@ Push-Location (Join-Path $root 'app')
 try {
     flutter build windows --debug --no-pub -t tool/windows_platform_check.dart
     if ($LASTEXITCODE) { throw 'Test build failed' }
-    $exe = (Resolve-Path 'build/windows/x64/runner/Debug/iperf_gui.exe').Path
+    $exe = (Resolve-Path 'build/windows/x64/runner/Debug/Duplex.exe').Path
+    $info = (Get-Item -LiteralPath $exe).VersionInfo
+    if ($info.ProductName -cne 'Duplex' -or $info.FileDescription -cne 'Duplex') {
+        throw 'Unexpected Windows application name'
+    }
 } finally {
     Pop-Location
 }
@@ -92,6 +96,9 @@ try {
     if ($result[0] -ne 'taskbar OK') { throw 'Taskbar check failed' }
     'Taskbar progress, indeterminate and clear OK'
     if ($runner.HasExited -or ![IperfTestWindow]::IsWindowVisible($hwnd)) { throw 'No test window' }
+    $runner.Refresh()
+    if ($runner.MainWindowTitle -cne 'Duplex') { throw 'Unexpected title bar text' }
+    'Duplex product and window title OK'
     $checkCaption = [Environment]::OSVersion.Version.Build -ge 22000 -and [int]$result[1] -ge 0
     if ($checkCaption) {
         foreach ($show in 3,9) {

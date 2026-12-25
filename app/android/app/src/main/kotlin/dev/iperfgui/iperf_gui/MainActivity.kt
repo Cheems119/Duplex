@@ -118,7 +118,7 @@ class MainActivity : FlutterActivity() {
                         }, result)
                         "sendFile", "save" -> {
                             val name = requireNotNull(call.argument<String>("name"))
-                            require(name.matches(Regex("iperf3-[0-9-]+[.](csv|json|png|txt)")))
+                            require(name.matches(Regex("Duplex-[0-9-]+[.](csv|json|png|txt)")))
                             val bytes = requireNotNull(call.argument<ByteArray>("bytes"))
                             val mime = requireNotNull(call.argument<String>("mime"))
                             if (call.method == "sendFile") {

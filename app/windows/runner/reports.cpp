@@ -14,7 +14,7 @@ void PickFile(HWND owner, const std::string& name, Result* result) {
   const auto dot = name.rfind('.');
   const auto ext = name.substr(dot + 1);
   if (dot == std::string::npos || dot <= 7 || name.size() > 128 ||
-      name.compare(0, 7, "iperf3-") != 0 ||
+      name.compare(0, 7, "Duplex-") != 0 ||
       name.find_first_not_of("0123456789-", 7) != dot ||
       (ext != "txt" && ext != "png" && ext != "csv" && ext != "json")) {
     result->Error("filename");

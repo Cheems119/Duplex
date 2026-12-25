@@ -1,14 +1,16 @@
 <p align="center">
   <img src="app/assets/branding/iperf3-09-icon.png" width="80" height="80" alt="">
 </p>
-<h1 align="center">iperf3 GUI</h1>
-<p align="center">在手机、平板和电脑之间测量局域网吞吐量。</p>
+<h1 align="center">Duplex</h1>
+<p align="center">基于 iPerf3 的局域网测速工具</p>
 <p align="center"><b>Windows x64 · Android ARM64</b></p>
-<p align="center"><a href="https://github.com/Cheems119/iperf3-GUI/releases/latest"><strong>下载最新版</strong></a> · <a href="CHANGELOG.md">更新日志</a> · <a href="PRIVACY.md">隐私说明</a> · <a href="SECURITY.md">安全反馈</a></p>
-<p align="center"><a href="https://github.com/Cheems119/iperf3-GUI/actions/workflows/checks.yml"><img alt="自动测试" src="https://github.com/Cheems119/iperf3-GUI/actions/workflows/checks.yml/badge.svg"></a></p>
+<p align="center"><a href="https://github.com/Cheems119/Duplex/releases/latest"><strong>下载最新版</strong></a> · <a href="CHANGELOG.md">更新日志</a> · <a href="PRIVACY.md">隐私说明</a> · <a href="SECURITY.md">安全反馈</a></p>
+<p align="center"><a href="https://github.com/Cheems119/Duplex/actions/workflows/checks.yml"><img alt="自动测试" src="https://github.com/Cheems119/Duplex/actions/workflows/checks.yml/badge.svg"></a></p>
 <p align="center"><a href="README.md">English</a> · 简体中文</p>
 
-两台设备打开应用，选择附近设备，对方确认后就能看到实时测速曲线。路由器、NAS 或电脑已运行标准 [iperf3](https://github.com/esnet/iperf) 服务时，也可以直接填写地址测速。
+在同一局域网的两台设备上打开 Duplex，选择附近设备，对方确认后就能在两端看到实时测速曲线。路由器、NAS 或电脑已运行标准 [iperf3](https://github.com/esnet/iperf) 服务时，也可以直接填写地址测速。
+
+*Duplex 原名 iperf3 GUI。[v1.0.0 安装包](https://github.com/Cheems119/Duplex/releases/tag/v1.0.0) 仍使用旧名称。*
 
 <p align="center">
   <img width="31%" src="docs/media/zh/nearby.png" alt="选择附近设备">

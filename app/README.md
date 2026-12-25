@@ -1,4 +1,4 @@
-# iperf3 GUI 开发与运行
+# Duplex 开发与运行
 
 当前支持 Windows x64 和 Android arm64-v8a。应用入口是 lib/main.dart，真实输出回放仅在 test/ 下。
 
@@ -38,7 +38,9 @@ flutter build apk --release --target-platform android-arm64
 
 ## 运行 Windows 版本
 
-解压整个 Windows 构建目录，保留 data 和同目录动态库。运行 iperf_gui.exe。初次选择「添加目标」，填写可访问的 iperf3 服务地址和端口。保存后点击「开始测速」。测速默认使用 TCP 上传、10 秒、单流、每秒报告。下载会向同一对端发起反向测试。客户端不执行额外端口探测。
+解压整个 Windows 构建目录，保留 data 和同目录动态库。运行 `Duplex.exe`。初次选择「添加目标」，填写可访问的 iperf3 服务地址和端口。保存后点击「开始测速」。测速默认使用 TCP 上传、10 秒、单流、每秒报告。下载会向同一对端发起反向测试。客户端不执行额外端口探测。
+
+Windows 的应用支持目录由产品名决定。新版优先沿用 `%APPDATA%\dev.iperfgui\iperf_gui`，首次使用时若无旧目录则使用 `%APPDATA%\dev.iperfgui\Duplex`。Android 继续使用原应用 ID `dev.iperfgui.iperf_gui`。
 
 - 目标选择器可切换、编辑和移除收藏。展开「高级参数」并选择「编辑高级参数」，可切换 TCP／UDP，配置并行流、预热、采样、目标速率、IP 版本、本地绑定、连接超时、块长度、缓冲区、MSS、TCP_NODELAY、DSCP、旧版服务端发包定时器、64 位 UDP 计数器和重复载荷。应用后可复制对应命令。
 - 「双向」同时运行上传和下载。两方向使用相同流数和目标速率，结果页可分别查看。目标速率按每个方向的总量填写，程序先除以流数，再向下取整为每条流的 bit/s。UDP 需要明确填写目标速率。TCP 留空时使用引擎默认值。
@@ -86,7 +88,7 @@ Android 和 Windows 互测时，Windows 主动建立 iperf 连接，Android 在�
 
 ```powershell
 flutter build windows --debug --no-pub --target tool/lan_loopback.dart
-Start-Process -FilePath .\build\windows\x64\runner\Debug\iperf_gui.exe -WindowStyle Hidden -Wait
+Start-Process -FilePath .\build\windows\x64\runner\Debug\Duplex.exe -WindowStyle Hidden -Wait
 flutter build windows --debug --no-pub --target lib/main.dart
 ```
 
