@@ -1,0 +1,44 @@
+name: iperf_gui
+description: 本机局域网吞吐量测试
+publish_to: none
+version: 1.0.0+12
+
+environment:
+  sdk: ^3.11.5
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  intl: ^0.20.2
+  flutter_riverpod: ^2.6.1
+  flutter_rust_bridge: 2.11.1
+  path_provider: ^2.1.5
+  # Keep the platform-channel implementation compatible with the pinned r27 NDK.
+  path_provider_android: 2.2.22
+
+dev_dependencies:
+  integration_test:
+    sdk: flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - assets/branding/iperf3-09-icon.png
+    - assets/fonts/OFL.txt
+    - assets/licenses/
+  fonts:
+    - family: MaterialSymbolsRounded
+      fonts:
+        - asset: assets/fonts/MaterialSymbolsRounded.ttf
+    - family: MaterialSymbolsFilled
+      fonts:
+        - asset: assets/fonts/MaterialSymbolsFilled.ttf
+    - family: Google Sans
+      fonts:
+        - asset: assets/fonts/GoogleSans.ttf

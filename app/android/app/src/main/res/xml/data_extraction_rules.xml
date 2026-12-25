@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- The engine stores preferences and history in the app's files directory.
+         Keep the platform's device-to-device migration policy unchanged. -->
+    <cloud-backup>
+        <exclude domain="file" path="." />
+    </cloud-backup>
+</data-extraction-rules>

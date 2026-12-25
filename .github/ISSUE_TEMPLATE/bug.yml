@@ -1,0 +1,28 @@
+name: Bug report · 问题反馈
+description: Report unexpected behavior · 报告异常行为
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Remove addresses, notes, device identifiers and credentials. For security reports, see [SECURITY.md](https://github.com/Cheems119/iperf3-GUI/blob/main/SECURITY.md).
+        请移除地址、备注、设备标识和凭据。安全问题请按安全政策私下报告。
+  - type: input
+    id: environment
+    attributes:
+      label: App and OS versions · 应用与系统版本
+      placeholder: 1.0.0, Android 16 / Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce · 复现步骤
+      description: Include test mode and protocol if relevant. 如与测速有关，请注明方向和协议。
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Expected and actual behavior · 预期与实际结果
+    validations:
+      required: true

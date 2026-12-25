@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="384"
+    android:viewportHeight="384">
+    <!-- Keep the original SVG scale (0.84375) inside the central 72 of 108 dp. -->
+    <group
+        android:pivotX="192"
+        android:pivotY="192"
+        android:scaleX="0.5625"
+        android:scaleY="0.5625">
+        <path
+            android:fillColor="#47B0F4"
+            android:pathData="M116 92H364L329.359 152H116A30 30 0 0 1 116 92Z" />
+        <path
+            android:fillColor="#245EF5"
+            android:pathData="M58 172H317.812L283.171 232H58A30 30 0 0 1 58 172Z" />
+        <path
+            android:fillColor="#10244D"
+            android:pathData="M116 252H271.624L236.983 312H116A30 30 0 0 1 116 252Z" />
+    </group>
+</vector>

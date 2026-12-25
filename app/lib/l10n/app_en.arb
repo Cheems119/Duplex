@@ -1,0 +1,519 @@
+{
+  "@@locale": "en",
+  "nearby": "Nearby devices",
+  "nearbyAllow": "Visible to nearby devices",
+  "nearbyEmpty": "Open the app on another device on this network and enable visibility.",
+  "nearbyUnavailable": "Can’t discover devices. Check your LAN connection and refresh.",
+  "nearbySettings": "Device profile",
+  "nearbyPhone": "Phone",
+  "nearbyTablet": "Tablet",
+  "nearbyLaptop": "Laptop",
+  "nearbyDesktop": "Desktop",
+  "nearbyInvite": "Request test",
+  "nearbyIncoming": "Test request",
+  "nearbyWaiting": "Awaiting approval",
+  "nearbyDecline": "Decline",
+  "nearbyAccept": "Accept and test",
+  "nearbyDeclined": "Request declined",
+  "nearbyExpired": "Request expired",
+  "nearbyCancelled": "Request cancelled",
+  "nearbyOffline": "Device unavailable. Refresh nearby devices.",
+  "nearbyBusy": "Device busy. Try again shortly.",
+  "nearbyConsent": "Check the name and address. Approval covers one test. Either device can stop it.",
+  "nearbyDetails": "One IPv4 test with the settings below. Other advanced settings use defaults.",
+  "nearbyRate": "Rate per direction",
+  "nearbyUnlimited": "Unlimited",
+  "nearbyOmit": "Warm-up",
+  "nearbyTimer": "Expires in {count} s",
+  "nearbyNameError": "Remove control characters",
+  "nearbyLegacyEmpty": "No manual servers found",
+  "@nearbyTimer": {"placeholders":{"count":{"type":"int"}}},
+  "navTest": "Test",
+  "continuous": "Continuous",
+  "repeatRounds": "Rounds",
+  "repeatGap": "Time between rounds",
+  "repeatManual": "Until stopped",
+  "repeatHelp": "Each round is saved separately. Failed connections retry after at least 5 s.",
+  "repeatLimit": "Summary and export keep the latest 100 rounds. History limits still apply.",
+  "repeatStopped": "Continuous test stopped",
+  "repeatWait": "Next round in {seconds} s",
+  "@repeatWait": {"placeholders":{"seconds":{"type":"int"}}},
+  "repeatRound": "Round {count}",
+  "@repeatRound": {"placeholders":{"count":{"type":"int"}}},
+  "repeatRange": "Enter a whole number from {min} to {max}",
+  "@repeatRange": {"placeholders":{"min":{"type":"int"},"max":{"type":"int"}}},
+  "repeatResults": "Round results",
+  "repeatSavedError": "Round not saved. Testing stopped. Check storage.",
+  "navServer": "Server",
+  "lan": "LAN",
+  "lanDevices": "LAN devices",
+  "lanAllow": "Advertise this server",
+  "lanPrivacy": "For this session, devices on your network can see your name, address, port and availability while listening.",
+  "lanPublic": "Visible on LAN",
+  "lanFailed": "Discovery unavailable. Connect by address.",
+  "lanName": "Device name",
+  "lanHelp": "For direct connections, open Server on the other device, enable advertising and start listening.",
+  "lanError": "Can’t receive announcements. Check your network and firewall, then refresh or add a target.",
+  "lanEmpty": "No devices found yet",
+  "lanHint": "Tap a device to use it as a target, or check several to test in order.",
+  "lanBusy": "Busy",
+  "lanSaved": "Saved · Status unknown",
+  "lanBatch": "Run in order",
+  "lanQueue": "Device tests",
+  "lanPending": "Queued",
+  "lanSkipped": "Skipped",
+  "lanStop": "Stop queue",
+  "lanSummary": "Test summary",
+  "lanCompare": "Select two results to compare",
+  "lanRefresh": "Refresh devices",
+  "lanStopped": "Queue stopped",
+  "lanPartial": "Partial result",
+  "lanNotSaved": "Not saved",
+  "lanDiscovery": "Nearby servers",
+  "lanStopFirst": "Stop the local server first",
+  "lanOrder": "Runs in selection order, one device at a time.",
+  "navHistory": "History",
+  "settings": "Settings",
+  "platformSettings": "System integration",
+  "keepScreenOn": "Keep screen on",
+  "keepScreenHint": "While testing, waiting between rounds or listening in the foreground.",
+  "backgroundTasks": "Run in background",
+  "backgroundHint": "Continue tests and listening when switching apps. Stop from the notification.",
+  "notificationRequired": "Allow task notifications so you can stop at any time.",
+  "notificationSettings": "Notification settings",
+  "backgroundFailed": "Background service unavailable. Switching apps will stop the task.",
+  "minimizeTray": "Minimize to tray",
+  "trayShow": "Show window",
+  "trayExit": "Exit",
+  "tasksChannel": "Tests and server",
+  "platformProgress": "The taskbar shows test progress.",
+  "backToTest": "Back to test",
+  "androidEngineUnavailable": "Engine unavailable. Check the installation and free space.",
+  "desktopEngineUnavailable": "Engine unavailable. Check the installation folder and file permissions.",
+  "settingsSaveFailed": "Settings not saved. Check free space.",
+  "language": "Language",
+  "appearance": "Theme",
+  "themeSystem": "System",
+  "themeLight": "Light",
+  "themeDark": "Dark",
+  "testDefaults": "Defaults",
+  "newTargetPort": "Port for new targets",
+  "defaultPort": "Default port",
+  "testDuration": "Duration",
+  "defaultDurationSeconds": "Default duration (s)",
+  "engine": "Engine",
+  "unavailable": "Unavailable",
+  "engineDefaultSummary": "TCP · 1 stream · 1 s sampling",
+  "data": "Data",
+  "localHistory": "Local history",
+  "historyLimit": "Up to 100 tests or 5 MiB.",
+  "about": "About",
+  "idle": "Idle",
+  "connecting": "Connecting",
+  "testing": "Testing",
+  "summarizing": "Finalizing",
+  "stopping": "Stopping",
+  "completed": "Completed",
+  "cancelled": "Canceled",
+  "failed": "Failed",
+  "interrupted": "Interrupted",
+  "upload": "Upload",
+  "download": "Download",
+  "bidir": "Bidirectional",
+  "bidirShort": "Both",
+  "addressFamilyMismatch": "Match the target and local addresses to the selected IP version.",
+  "notEnoughPorts": "Lower the starting port to fit all streams.",
+  "udpRateRequired": "Set the UDP rate per direction.",
+  "rateTooLow": "Allow at least 1 bit/s per stream.",
+  "rateTooHigh": "Total rate cannot exceed 10,000 Mbps.",
+  "serverBusy": "Server busy. Try again shortly.",
+  "connectionRefused": "Connection refused. Check the server and port.",
+  "connectionTimedOut": "Connection timed out. Check the network, address and access rules.",
+  "networkUnreachable": "Network unreachable. Check your connection and target address.",
+  "engineStartFailed": "iperf3 failed to start. Check the installation.",
+  "stopFailed": "Couldn’t stop the test. Check the engine.",
+  "previousTestInterrupted": "Previous test interrupted.",
+  "incompleteResults": "Incomplete results. Check the network and server.",
+  "networkTest": "Test",
+  "operationFailedRetry": "Action failed. Check the engine and retry.",
+  "stopTest": "Stop",
+  "startingConnection": "Connecting",
+  "stopServerAndTest": "Stop server and run test",
+  "addTarget": "Add target",
+  "startTest": "Start",
+  "retry": "Retry",
+  "testAgain": "Retest",
+  "retryHistorySave": "Not saved. Retry save",
+  "saveFailed": "Save failed. Check free space.",
+  "editParameters": "Edit test",
+  "testConfiguration": "Configuration",
+  "testTarget": "Target",
+  "targetHint": "Address and port",
+  "transferDirection": "Direction",
+  "customDuration": "Custom duration",
+  "testDurationSeconds": "Duration (s)",
+  "advancedParameters": "Advanced",
+  "editAdvancedParameters": "Edit options",
+  "copyCommand": "Copy command",
+  "close": "Close",
+  "trafficAndSampling": "Traffic",
+  "parallelStreams": "Streams",
+  "warmupSeconds": "Warm-up (s)",
+  "sampleIntervalMs": "Sample interval (ms)",
+  "bitratePerDirection": "Rate per direction (Mbps)",
+  "udpNeedsRate": "UDP requires a rate",
+  "enterValidRate": "Enter a valid rate",
+  "udpRateHint": "Combined rate for all streams",
+  "tcpRateHint": "Leave blank for the TCP default",
+  "legacyPacingTimer": "Pacing timer (µs)",
+  "legacyServerHint": "For older iperf3 servers",
+  "connectionAndSockets": "Connection",
+  "ipVersion": "IP version",
+  "automatic": "Auto",
+  "connectTimeoutMs": "Connection timeout (ms)",
+  "bindLocalIp": "Local IP",
+  "enterLocalIp": "Enter a local IPv4 or IPv6 address",
+  "automaticBindHint": "Leave blank to auto-select",
+  "localStartPort": "First local data port",
+  "ephemeralPortHint": "Leave blank for ephemeral ports",
+  "udpLengthBytes": "Datagram size (bytes)",
+  "blockLengthBytes": "Block size (bytes)",
+  "socketBufferBytes": "Socket buffer (bytes)",
+  "tcpMssBytes": "TCP MSS (bytes)",
+  "udpCounters64": "64-bit UDP counters",
+  "disableNagle": "Disable Nagle’s algorithm",
+  "repeatingPayload": "Repeating payload",
+  "resetDefaults": "Reset",
+  "applyParameters": "Apply",
+  "engineDefaultHint": "Leave blank for the default",
+  "history": "History",
+  "historyReadFailed": "Couldn’t load history",
+  "historyEmpty": "No tests yet",
+  "historyMenu": "More options",
+  "sortFilter": "Sort & filter",
+  "historyOrder": "Sort by",
+  "historyAsc": "Ascending",
+  "historyDesc": "Descending",
+  "historyVolume": "Data",
+  "historyBothHint": "Bidirectional tests use the sum of both directions.",
+  "historySearch": "Search targets or notes",
+  "allTargets": "All targets",
+  "historyProtocol": "Protocol",
+  "historyReset": "Reset",
+  "historyApply": "Apply",
+  "historyNoMatches": "No matches",
+  "historyCount": "{count, plural, one{1 record} other{{count} records}}",
+  "@historyCount": {"placeholders": {"count": {"type": "int"}}},
+  "historyNote": "Note",
+  "addHistoryNote": "Add note",
+  "editHistoryNote": "Edit note",
+  "clearHistoryNote": "Clear note",
+  "noteSaveFailed": "Note not saved. Check storage and history limits.",
+  "compareRecords": "Compare",
+  "selectForComparison": "Select two records to compare",
+  "swapRecords": "Swap records",
+  "comparisonChange": "Change from A to B",
+  "historyPeak": "Peak",
+  "historyMinimum": "Minimum",
+  "comparisonMismatch": "Test conditions differ. Compare with care.",
+  "comparisonPartial": "Partial results. Only recorded data is shown.",
+  "comparisonCommon": "Comparing the shared direction only",
+  "comparisonMissing": "No intervals",
+  "shareResults": "Share results",
+  "shareAction": "Share",
+  "exportRecords": "Export records",
+  "exportMatches": "Export matches",
+  "exportSelected": "Export selection",
+  "exportSave": "Save as",
+  "shareText": "Summary",
+  "sharePicture": "Image",
+  "shareTarget": "Include names and addresses",
+  "shareNotes": "Include notes",
+  "shareCsvHint": "One row per direction with rates, data and quality metrics.",
+  "shareJsonHint": "Includes settings, statistics and every recorded interval.",
+  "exportSuccess": "File saved",
+  "exportError": "Couldn’t prepare or save the file. Check storage and try again.",
+  "shareError": "Couldn’t open the share menu. Try again.",
+  "shareBlocked": "Finish testing or listening to save or share.",
+  "exportBusy": "Preparing data…",
+  "shareCopy": "Copy summary",
+  "copyPicture": "Copy image",
+  "shareEmpty": "No records to share",
+  "shareInfo": "Share & export",
+  "shareFull": "Files include all directions for the selected records.",
+  "selectRecords": "Select records",
+  "clearHistory": "Clear history",
+  "selectAll": "Select all",
+  "deselectAll": "Deselect all",
+  "selectedCount": "{count} selected",
+  "@selectedCount": {"placeholders": {"count": {"type": "int"}}},
+  "deleteRecordsPrompt": "Delete {count, plural, one{1 record} other{{count} records}}?",
+  "@deleteRecordsPrompt": {"placeholders": {"count": {"type": "int"}}},
+  "clearHistoryPrompt": "Clear history?",
+  "clearHistoryWarning": "{count, plural, one{1 record will be permanently deleted.} other{All {count} records will be permanently deleted.}}",
+  "@clearHistoryWarning": {"placeholders": {"count": {"type": "int"}}},
+  "cannotUndo": "This can’t be undone.",
+  "deleting": "Deleting…",
+  "deleteIncomplete": "Couldn’t delete {count, plural, one{1 record} other{{count} records}}. Try again.",
+  "@deleteIncomplete": {"placeholders": {"count": {"type": "int"}}},
+  "loadMore": "Load more",
+  "testDetails": "Details",
+  "detailsReadFailed": "Couldn’t load details",
+  "reuseParameters": "Reuse settings",
+  "retrySave": "Retry save",
+  "deleteRecordPrompt": "Delete this record?",
+  "cancel": "Cancel",
+  "delete": "Delete",
+  "deleteFailed": "Couldn’t delete this record",
+  "deleteRecord": "Delete",
+  "serverStarting": "Starting",
+  "serverListening": "Listening",
+  "serverListenFailed": "Couldn’t listen. Check the address or try another port.",
+  "serverIdle": "Not listening",
+  "waitingForSamples": "Waiting for samples",
+  "localServer": "Server",
+  "copyAddress": "Copy address",
+  "peer": "Peer",
+  "localSending": "Sending",
+  "localReceiving": "Receiving",
+  "listenAddress": "Listen address",
+  "refreshLocalAddresses": "Refresh addresses",
+  "port": "Port",
+  "listenPort": "Listen port",
+  "loopbackHint": "Only this device can connect.",
+  "lanServerHint": "Use a trusted LAN. The server listens only on this address. Firewall rules stay unchanged.",
+  "operationFailed": "Action failed. Check the engine.",
+  "clientTestRunning": "Client test running",
+  "stopListening": "Stop",
+  "startListening": "Start",
+  "copied": "Copied",
+  "copyFailed": "Couldn't copy. Try again.",
+  "localDevice": "This device",
+  "addFirstDevice": "Add a target",
+  "ready": "Ready",
+  "addTargetDescription": "Enter the address of an iperf3 server.",
+  "receiverAverageRate": "Receiver average",
+  "senderAverageRate": "Sender average",
+  "partialResults": "Partial results",
+  "localReceiveRate": "Local receive rate",
+  "localSendRate": "Local send rate",
+  "testTime": "Time",
+  "sender": "Sender",
+  "averageMissingSamples": "Average (missing samples)",
+  "averageRate": "Average",
+  "transferred": "Transferred",
+  "tcpRetransmits": "TCP retransmits",
+  "udpJitter": "UDP jitter",
+  "udpLoss": "UDP loss",
+  "viewAndCopyAddress": "View address",
+  "uploadResults": "Upload",
+  "downloadResults": "Download",
+  "warmingUp": "Warming up",
+  "noSamples": "No samples",
+  "viewIntervalData": "Intervals",
+  "intervalData": "Intervals",
+  "testProgress": "Test progress",
+  "throughput": "Throughput",
+  "noIntervalData": "No intervals",
+  "savedTargets": "Saved targets",
+  "editTarget": "Edit target",
+  "optionalDeviceName": "Name (optional)",
+  "hostAddress": "Address",
+  "hostHint": "IPv4, IPv6, or hostname",
+  "hostValidation": "Enter a valid address without the port",
+  "removeSavedTarget": "Remove target",
+  "save": "Save",
+  "confirm": "OK",
+  "integerRange": "Enter an integer ({min}–{max})",
+  "@integerRange": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "inclusiveRange": "Enter 1–{max}",
+  "@inclusiveRange": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "seconds": "{count} s",
+  "@seconds": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "spokenSeconds": "{count, plural, one{1 second} other{{count} seconds}}",
+  "@spokenSeconds": {
+    "description": "Screen reader label for a duration displayed in seconds.",
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "durationProgress": "{elapsed} / {total} s",
+  "@durationProgress": {
+    "placeholders": {
+      "elapsed": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "streamCount": "{count, plural, one{1 stream} other{{count} streams}}",
+  "@streamCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "samplingSummary": "{interval} s sampling",
+  "@samplingSummary": {
+    "description": "Read-only sampling interval, in seconds for English and milliseconds for Chinese.",
+    "placeholders": {
+      "interval": {
+        "type": "num"
+      }
+    }
+  },
+  "bothRates": "{rate} Mbps per direction · {total} Mbps total",
+  "@bothRates": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "rateSplit": "{total} Mbps total · {streamRate} Mbps per stream",
+  "@rateSplit": {
+    "placeholders": {
+      "total": {
+        "type": "String"
+      },
+      "streamRate": {
+        "type": "String"
+      }
+    }
+  },
+  "sendValue": "Send {rate}",
+  "@sendValue": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "receiveValue": "Receive {rate}",
+  "@receiveValue": {
+    "placeholders": {
+      "rate": {
+        "type": "String"
+      }
+    }
+  },
+  "retransmitValue": "{count}",
+  "@retransmitValue": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "lostPackets": "{count, plural, one{1 packet} other{{count} packets}}",
+  "@lostPackets": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "packetLoss": "{lost} / {total} ({percent}%)",
+  "@packetLoss": {
+    "placeholders": {
+      "lost": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "intervalRange": "{start}–{end} s",
+  "@intervalRange": {
+    "placeholders": {
+      "start": {
+        "type": "String"
+      },
+      "end": {
+        "type": "String"
+      }
+    }
+  },
+  "chartDescription": "{direction} throughput, {count, plural, one{1 interval} other{{count} intervals}}, peak {peak}",
+  "@chartDescription": {
+    "placeholders": {
+      "direction": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      },
+      "peak": {
+        "type": "String"
+      }
+    }
+  },
+  "chartHint": "{count, plural, one{1 interval} other{{count} intervals}} · Select a point for details",
+  "@chartHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "intervalDetails": "{direction} · Local report · {count, plural, one{1 interval} other{{count} intervals}}",
+  "@intervalDetails": {
+    "placeholders": {
+      "direction": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "testTimeDescription": "Test time {time}",
+  "@testTimeDescription": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "licensesVersion": "{version} · Licenses",
+  "@licensesVersion": {
+    "placeholders": {
+      "version": {
+        "type": "String"
+      }
+    }
+  }
+}

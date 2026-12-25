@@ -1,0 +1,5 @@
+rust_input: crate::api
+rust_root: ../rust/iperf-bridge/
+dart_output: lib/data/native
+web: false
+build_runner: false

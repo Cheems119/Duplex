@@ -1,0 +1,43 @@
+name: Checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  windows:
+    runs-on: windows-2025
+    timeout-minutes: 35
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6.0.2
+        with:
+          persist-credentials: false
+      - name: Install Flutter 3.41.7
+        run: |
+          $sdk = Join-Path $env:RUNNER_TEMP 'flutter'
+          git clone --depth 1 --branch 3.41.7 https://github.com/flutter/flutter.git $sdk
+          if ($LASTEXITCODE -ne 0) { throw 'Could not fetch Flutter' }
+          if ((git -C $sdk rev-parse HEAD) -ne 'cc0734ac716fbb8b90f3f9db8020958b1553afa7') {
+            throw 'Unexpected Flutter revision'
+          }
+          Join-Path $sdk 'bin' | Out-File $env:GITHUB_PATH -Encoding utf8 -Append
+      - name: Restore Flutter dependencies
+        working-directory: app
+        run: flutter pub get --enforce-lockfile
+      - name: Analyze
+        working-directory: app
+        run: dart analyze
+      - name: Widget and unit tests
+        working-directory: app
+        run: flutter test --no-pub --reporter expanded
+      - name: Rust tests
+        working-directory: rust
+        run: cargo test --workspace --locked

@@ -1,0 +1,3 @@
+[workspace]
+members = ["iperf-core", "iperf-bridge"]
+resolver = "2"

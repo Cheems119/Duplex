@@ -1,0 +1,24 @@
+/.tools/
+/dist/
+/rust/target/
+**/build/
+*.log
+/app/android/app/src/main/jniLibs/
+/app/android/.kotlin/
+
+# Personal signing material and local overrides
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.key
+*.dpapi
+*.lineage
+*.cer
+key.properties
+signing.properties
+.env
+.env.*
+!.env.example
+__pycache__/

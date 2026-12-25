@@ -1,0 +1,14 @@
+name: Feature request · 功能建议
+description: Describe a use case · 描述你的使用场景
+body:
+  - type: textarea
+    id: usecase
+    attributes:
+      label: What are you trying to do? · 你希望完成什么操作？
+      description: Describe the platform and what gets in the way. 请说明平台与遇到的不便，勿填写私人信息。
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested behavior · 期望的行为
